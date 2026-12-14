@@ -2,7 +2,7 @@
 Contributors: savvasha
 Tags: sportspress, players, season, events, statistics
 Requires at least: 5.9
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 1.8.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
